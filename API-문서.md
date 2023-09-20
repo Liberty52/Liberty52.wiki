@@ -1,3 +1,0 @@
-# AUTH API
-
-# PRODUCT API
