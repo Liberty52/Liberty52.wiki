@@ -59,7 +59,7 @@ CI/CD (Continuous Integration/Continuous Deployment) 환경을 구축하고 관�
 
 
 
-#### 서버 측변
+#### 서버 측면
 
 - ADMIN 서비스: ADMIN 서비스는 ADMIN 관련 API를 제공하는 서비스입니다. ADMIN 서비스의 경우 많은 동기 호출이 일어나며, 향후 Product 서비스에 병합되거나, CQRS의 Read 또는 API 조합을 제공하는 계층으로 발전할 가능성이 높습니다.
 - PRODUCT 서비스: PRODUCT 서비스는 우리 시스템의 Core 서비스로 우리 비즈니스의 모든 핵심 기능은 PRODUCT 서비스에서 관리되어 집니다. PRODUCT 서비스의 경우 현재 거대한 덩어리진 형태로 구성되어 있으며, 향후 세밀한 형태의 모듈화 또는 서비스 분해가 발생할 가능성이 높습니다. 
