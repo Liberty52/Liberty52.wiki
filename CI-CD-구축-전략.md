@@ -6,6 +6,8 @@ CI/CD (Continuous Integration/Continuous Deployment) 환경을 구축하고 관�
 전략, 및 절차를 설명합니다.
 
 
+
+
 ### 1.2. 사용하는 용어 및 정의
 
 
@@ -35,18 +37,19 @@ CI/CD (Continuous Integration/Continuous Deployment) 환경을 구축하고 관�
 |      |       |
 
 
+<br>
+<br>
+
 ## 2. 현재의 아키텍처 및 환경 개요
 ### 2.1. MSA 애플리케이션 구성
 
 현재 저희 애플리케이션은 MSA (Microservices Architecture) 스타일로 구성되어 있습니다. 각 서비스는 스프링 클라우드와 같은 라이브러리를 활용하여 IAAS 환경에서 관리되고 있습니다. 또한, 서비스 간의 배포 의존성을 관리하기 위해 컨테이너 기술을 사용하고 있습니다. 배포 환경은 AWS의 EC2 인스턴스와 VPC (Virtual Private Cloud), ALB (Application Load Balancer), 그리고 Route 53과 같은 제품을 활용하여 구성되어 있습니다.
 
 
-<br>
-
 우리의 MSA 애플리케이션은 아래와 같은 서비스로 구성되어있습니다.
 
 
-<br>
+
 
 #### 클라이언트 측면
 
@@ -56,8 +59,6 @@ CI/CD (Continuous Integration/Continuous Deployment) 환경을 구축하고 관�
 
 
 
-<br>
-
 #### 서버 측변
 
 - ADMIN 서비스: ADMIN 서비스는 ADMIN 관련 API를 제공하는 서비스입니다. ADMIN 서비스의 경우 많은 동기 호출이 일어나며, 향후 Product 서비스에 병합되거나, CQRS의 Read 또는 API 조합을 제공하는 계층으로 발전할 가능성이 높습니다.
@@ -65,7 +66,6 @@ CI/CD (Continuous Integration/Continuous Deployment) 환경을 구축하고 관�
 - AUTH 서비스: AUTH 서비스는 소셜 로그인과 토큰 발급 등의 인증/인가와 회원 관리, 문의글 관리 등의 활동을 지원합니다. AUTH 서비스 또한 향후 각 로직의 비즈니스 역할에 맞게 보다 세밀한 형태의 모듈화 또는 서비스 분해가 발생할 가능성이 있습니다.
 
 
-<br>
 
 #### 백엔드 서비스 측면
 
@@ -75,7 +75,6 @@ CI/CD (Continuous Integration/Continuous Deployment) 환경을 구축하고 관�
 
 
 
-<br>
 
 #### 인프라 측면
 
