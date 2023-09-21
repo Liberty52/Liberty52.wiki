@@ -110,6 +110,12 @@ CI/CD (Continuous Integration/Continuous Deployment) 환경을 구축하고 관�
 
 AWS EC2 인스턴스 외에도 다음과 같은 AWS 리소스를 사용하여 우리의 애플리케이션 환경을 구성하고 있습니다.
 
+- VPC (Virtual Private Cloud): VPC는 가상 네트워크를 생성하고 관리하는 데 사용되며, 인스턴스 및 기타 리소스 간의 네트워크 연결을 구성합니다.
+- ALB (Application Load Balancer): ALB는 인바운드 트래픽을 받아 백엔드 EC2 인스턴스로 라우팅하는 데 사용됩니다. 또한 TLS 및 SSL 등의 인증을 수행하여 보안 트래픽을 관리합니다.
+- Route 53: Route 53은 DNS 서비스로, 도메인 이름 관리 및 네트워크 트래픽 라우팅에 사용됩니다. 도메인 이름을 관리하고, 사용자가 서비스에 액세스할 때 라우팅을 제어합니다.
+- Amazon S3 (Simple Storage Service): S3는 객체 스토리지 서비스로, 애플리케이션에서 사용되는 정적 파일 및 데이터를 저장하고 제공하는 데 사용됩니다.
+
+
 
 
 
