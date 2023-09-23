@@ -2,4 +2,4 @@
 
 
 - [API](https://github.com/Liberty52/Liberty52/wiki/Map-%E2%80%90-API-%EB%AC%B8%EC%84%9C)
-- [CI/CD 전략](https://github.com/Liberty52/Liberty52/wiki/CI-CD-%EC%A0%84%EB%9E%B5)
+- [CI/CD 전략](https://github.com/Liberty52/Liberty52/wiki/CI-CD-%EA%B5%AC%EC%B6%95-%EC%A0%84%EB%9E%B5)
