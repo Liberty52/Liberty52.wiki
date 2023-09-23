@@ -1029,33 +1029,7 @@ status
 
 
 ```
-<details>
-  <summary>[관리자] 상품 설명 조회</summary>
-<br>
 
-
-@안수민 (Unlicensed) 
-
-
-```
-GET /admin/product/introduction
-
->> REQUEST
-Header: 
-	Authorization: {token}
-	
-
-
->> RESPONSE
-data:
-{
-    "productId" : String
-	"multipartfile": Multipartfile 
-}
-
-status
-200: OK
-<<
 
 <details>
   <summary>[관리자] 상품 설명 조회</summary>
