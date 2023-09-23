@@ -1024,3 +1024,64 @@ status
 <<
 ```
 </details>
+
+## 상품 설명 관리
+
+<details>
+  <summary>[관리자] 배송비 조회</summary>
+<br>
+
+
+@박찬 (Unlicensed) 
+
+
+```
+GET /admin/product/introduction
+
+>> REQUEST
+Header: 
+	Authorization: {token}
+	
+data:
+{
+    "productId" : String
+	"multipartfile": Multipartfile 
+}
+
+>> RESPONSE
+
+
+status
+200: OK
+<<
+```
+</details>
+
+
+<details>
+  <summary>[관리자] 배송비 수정</summary>
+<br>
+
+
+@안수민 (Unlicensed) 
+
+
+```
+GET /admin/product/introduction
+
+>> REQUEST
+Header: 
+	Authorization: {token}
+	
+
+
+>> RESPONSE
+data:
+{
+    "productId" : String
+	"multipartfile": Multipartfile 
+}
+
+status
+200: OK
+<<
