@@ -1098,11 +1098,8 @@ status
 
 ```
 PATCH admin/product/{productId}/introduction
-Status: 
-  204: 수정 성공
-  404: productId에 해당하는 Product가 없음
 
->> Request 
+>> REQUEST 
 Headers: {
   LB-Role: role
 }
@@ -1111,6 +1108,10 @@ data: {
   "images": MultipartFile
 }
 
+>>RESPONSE
+Status: 
+  204: 수정 성공
+  404: productId에 해당하는 Product가 없음
 <<
 ```
 </details>
