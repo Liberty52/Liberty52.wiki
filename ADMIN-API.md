@@ -1084,6 +1084,5 @@ data:
 status
 200: OK
 <<
-<<
 ```
 </details>
