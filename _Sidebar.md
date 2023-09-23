@@ -1,2 +1,2 @@
 - [API 문서](https://github.com/Liberty52/Liberty52/wiki/Map-%E2%80%90-API-%EB%AC%B8%EC%84%9C)
-- [CI/CD 전략](https://github.com/Liberty52/Liberty52/wiki/CI-CD-%EA%B5%AC%EC%B6%95-%EC%A0%84%EB%9E%B5)
+- [[2023‐09‐23 기준] 아키텍처 및 환경 개요](https://github.com/Liberty52/Liberty52/wiki/%5B2023%E2%80%9009%E2%80%9023-%EA%B8%B0%EC%A4%80%5D-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%EB%B0%8F-%ED%99%98%EA%B2%BD-%EA%B0%9C%EC%9A%94)
