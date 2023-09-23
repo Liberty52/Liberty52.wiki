@@ -1105,7 +1105,7 @@ Headers: {
 }
 
 Data: {
-  "images": MultipartFile
+  "images": MultipartFile (required = false)
 }
 
 >> RESPONSE
