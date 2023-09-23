@@ -1027,35 +1027,30 @@ status
 
 ## 상품 설명 관리
 
+
+```
 <details>
-  <summary>[관리자] 상품 설명 추가</summary>
+<summary>(관리자)상품 소개 관리 추가</summary>
 <br>
 
 
-@박찬 (Unlicensed) 
-
+author: @parkcoldroad 
 
 ```
-GET /admin/product/introduction
+api
+POST  admin/product/{productId}/introduction
+Status: 
+  201: 추가 성공
+  404: productId에 해당하는 Product가 없음
 
->> REQUEST
-Header: 
-	Authorization: {token}
-	
-data:
-{
-    "productId" : String
-	"multipartfile": Multipartfile 
+Request Header: {
+Authorization: access_token
 }
 
->> RESPONSE
-
-
-status
-200: OK
-<<
-```
-</details>
+ {
+    "productId" : String,
+    "imageFile": MultipartFile
+ }
 
 
 <details>
