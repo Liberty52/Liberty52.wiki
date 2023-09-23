@@ -1567,10 +1567,31 @@ Response Status:
 
 
 
+<details>
+<summary>(관리자)상품 소개 관리 추가</summary>
+<br>
 
 
+author: @parkcoldroad 
 
+```
+api
+POST  admin/product/{productId}/introduction
+Status: 
+  201: 추가 성공
+  404: productId에 해당하는 Product가 없음
 
+Request Header: {
+Authorization: access_token
+}
+
+ {
+    "productId" : String,
+    "imageFile": MultipartFile
+ }
+
+```
+</details>
 
 
 
