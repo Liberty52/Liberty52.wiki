@@ -1028,7 +1028,7 @@ status
 ## 상품 설명 관리
 
 <details>
-  <summary>[관리자] 배송비 조회</summary>
+  <summary>[관리자] 상품 설명 추가</summary>
 <br>
 
 
@@ -1059,7 +1059,7 @@ status
 
 
 <details>
-  <summary>[관리자] 배송비 수정</summary>
+  <summary>[관리자] 상품 설명 조회</summary>
 <br>
 
 
