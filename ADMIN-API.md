@@ -1088,13 +1088,8 @@ status
 </details>
 
 
-</details>
-
-## 상품 설명 관리
-
-
 <details>
-  <summary>[관리자] 상품 설명 추가</summary>
+  <summary>[관리자] 상품 설명 수정</summary>
 <br>
 
 
