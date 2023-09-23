@@ -1052,6 +1052,7 @@ Authorization: access_token
     "imageFile": MultipartFile
  }
 
+</details>
 
 <details>
   <summary>[관리자] 상품 설명 조회</summary>
