@@ -1028,7 +1028,33 @@ status
 ## 상품 설명 관리
 
 
+<details>
+  <summary>[관리자] 상품 설명 추가</summary>
+<br>
+
+
+@박찬길 (Unlicensed) 
+
+
 ```
+api
+POST  admin/product/{productId}/introduction
+Status: 
+  201: 추가 성공
+  404: productId에 해당하는 Product가 없음
+
+Request Header: {
+Authorization: access_token
+}
+
+ {
+    "productId" : String,
+    "imageFile": MultipartFile
+ }
+
+<<
+```
+</details>
 
 
 <details>
@@ -1036,7 +1062,7 @@ status
 <br>
 
 
-@안수민 (Unlicensed) 
+@안수 (Unlicensed) 
 
 
 ```
@@ -1058,3 +1084,6 @@ data:
 status
 200: OK
 <<
+<<
+```
+</details>
