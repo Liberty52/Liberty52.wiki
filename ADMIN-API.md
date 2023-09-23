@@ -1104,7 +1104,7 @@ Headers: {
   LB-Role: role
 }
 
-data: {
+Data: {
   "images": MultipartFile
 }
 
