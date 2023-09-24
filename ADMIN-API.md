@@ -515,6 +515,7 @@ data(JSON)
 	"meanRating": float// 평균평점
 	"ratingCount": int,			// 리뷰수(평점 매긴 수)
 	"state": String,		// 상품 판매 상태
+        "introductionImageUrl": String,  //상품 설명 이미지
 	
 }
 
@@ -549,7 +550,6 @@ LB-Role: role
 
 >> RESPONSE
 data(JSON)
-data(JSON)
 {   
   [
 		"id": String,			// 상품 ID
@@ -559,6 +559,7 @@ data(JSON)
 		"meanRating": float		// 평균평점
 		"ratingCount": int,		// 리뷰수(평점 매긴 수)
 		"state": String,		// 상품 판매 상태
+                "introductionImageUrl": String,  //상품 설명 이미지
 	]
 }
 
