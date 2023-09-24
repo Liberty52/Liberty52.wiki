@@ -1038,20 +1038,19 @@ status
 
 ```
 api
-POST  admin/product/{productId}/introduction
+POST  /product/{productId}/introduction
 Status: 
-  201: 추가 성공
+  201: 추가 성공 (nullable = true이기 때문에 이미지 파일 안 넣어도 201이 뜨긴함)
   404: productId에 해당하는 Product가 없음
 
-Request Header: {
-Authorization: access_token
+>> REQUEST 
+Headers: {
+  LB-Role: role
 }
 
- {
-    "productId" : String,
-    "imageFile": MultipartFile
- }
-
+Data: {
+  "images": MultipartFile (required = false)
+}
 <<
 ```
 </details>
@@ -1062,7 +1061,7 @@ Authorization: access_token
 <br>
 
 
-@안수 (Unlicensed) 
+@안수민 (Unlicensed) 
 
 
 ```
