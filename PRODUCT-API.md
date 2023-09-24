@@ -1513,6 +1513,7 @@ Response Body: {
     name: string,     Liberty 52_Frame,  제품 이름
     state: string,    onSale , 판매 상태
     price: number     100원 , 가격
+    introductionImageUrl: string    상품소개 이미지
   }],
   totalCount: number,
   numberOfElements: number,
@@ -1543,7 +1544,8 @@ Response Body: {
   id: string,                  LIB-001, 제품 아이디
   name: string,                Liberty 52_Frame, 제품 이름
   state: string,               onSale ,  판매 상태
-  price: number                100원 ,   가격
+  price: number,                100원 ,   가격
+  introductionImageUrl: string    상품소개 이미지
   options: [{
     id: string,               옵션 아이디
     name: string,             옵션 이름
