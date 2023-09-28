@@ -752,10 +752,9 @@ LB-Role: role
 
 data(JSON)
 {   
-        
-		"name": String,			// 옵션 이름
-    	        "require": Boolean,      	// 필수 선택 여부
-		"onSale": Boolean,		// 현재 판매 중인 옵션인지 여부
+   "name": String,	// 옵션 이름
+   "require": Boolean,  // 필수 선택 여부
+   "onSale": Boolean,	// 현재 판매 중인 옵션인지 여부
 
 }
 
