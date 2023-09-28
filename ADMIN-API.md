@@ -509,13 +509,13 @@ LB-Role: role
 data(JSON)
 {
 	"id": String,			// 상품 ID
-	"pictureUrl": string,			// 상품 사진 url
+	"pictureUrl": string,		// 상품 사진 url
 	"name": string,			// 상품 제목
-	"price": long,		// 상품 가격
+	"price": long,		        // 상품 가격
 	"meanRating": float// 평균평점
-	"ratingCount": int,			// 리뷰수(평점 매긴 수)
+	"ratingCount": int,		// 리뷰수(평점 매긴 수)
 	"state": String,		// 상품 판매 상태
-        "introductionImageUrl": String,  //상품 설명 이미지
+        "introductionImageUrl": String  //상품 설명 이미지
 	
 }
 
@@ -553,7 +553,7 @@ data(JSON)
 {   
   [
 		"id": String,			// 상품 ID
-    	"pictureUrl": string,	// 상품 사진 url
+    	        "pictureUrl": string,	        // 상품 사진 url
 		"name": string,			// 상품 제목
 		"price": long,			// 상품 가격
 		"meanRating": float		// 평균평점
@@ -608,8 +608,9 @@ data(JSON)
 		
 			"optionDetailId": String
 			"optionDetailName": String	// 선택항목 이름
-			"price": int,				// 해당 옵션 추가가격(평점 매긴 수)
-			"onSale": boolean,			// 현재 판매 중인 선택항목 여부
+			"price": Integer,		// 해당 옵션 추가가격(평점 매긴 수)
+			"onSale": boolean,		// 현재 판매 중인 선택항목 여부
+                        "stock": Integer                // 해당 옵션 재고량
 		]			
 
 	]
@@ -647,9 +648,9 @@ LB-Role: role
 data(JSON)
 {   
         
-		"name": String,			// 옵션 이름
-    	"price": Integer,      	// 필수 선택 여부
-		"onSale": Boolean,			// 현재 판매 중인 옵션인지 여부
+		"name": String,		// 옵션 이름
+    	        "price": Integer,      	// 옵션 가격
+		"onSale": Boolean,	// 현재 판매 중인 옵션인지 여부
 
 }
 
@@ -713,14 +714,16 @@ LB-Role: role
 
 data(JSON)
 {
-  "name": String
-  "price": Integer
-  "onSale": Boolean
+  "name": String,
+  "price": Integer,
+  "onSale": Boolean,
+  "stock" : Integer
+
 }
 
 status
 200 ok - 삭제 성공
-400 BadRequest - 잘못된 요청 (유효하지 않은 noticeId로 요청한 경우 등)
+400 BadRequest - 잘못된 요청 (유효하지 않은 optionDetailId로 요청한 경우 등)
 401 Unauthorized - 인증 실패 (로그인을 하지 않은 경우 등)
 403 Forbidden - 인가 실패 (관리자가 아닌 계정으로 요청한 경우 등)
 <<
@@ -751,8 +754,8 @@ data(JSON)
 {   
         
 		"name": String,			// 옵션 이름
-    	"require": Boolean,      	// 필수 선택 여부
-		"onSale": Boolean,			// 현재 판매 중인 옵션인지 여부
+    	        "require": Boolean,      	// 필수 선택 여부
+		"onSale": Boolean,		// 현재 판매 중인 옵션인지 여부
 
 }
 
