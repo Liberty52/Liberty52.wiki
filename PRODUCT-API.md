@@ -1555,6 +1555,7 @@ Response Body: {
       name: string,           이젤 거치형/벽걸이형  상세 옵션 이름
       price: number           상세 옵션 추가 요금
       isOnSale; boolean       상세 옵션 품절 여부
+      stock: Integer          상품 옵션 재고량
     }]
   }]
 }
