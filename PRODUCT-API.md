@@ -34,7 +34,7 @@ Request Header: AUTHORIZATION
 Request body: {
       "dto": {
          "productName": string,
-         "options": string[],
+         "optionDetailIds": string[],
          "quantity": number
       },
     "imageFile": MultipartFile
@@ -51,7 +51,7 @@ Request Header: AUTHORIZATION
 body: {
 	"dto": {
 		"productName": string,
-		"options": string[],
+		"optionDetailIds": string[],
 		"quantity": number
 	},
 	"imageFile": MultipartFile
@@ -105,7 +105,9 @@ Response: {
             "quantity": number,
             "options": [
                 {
+                    "optionId": string, 
                     "optionName": string, 
+                    "detailId": string, 
                     "detailName": string, 
                     "price": number,
                     "require": boolean
