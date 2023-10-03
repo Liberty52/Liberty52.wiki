@@ -138,7 +138,7 @@ Request Header: AUTHORIZATION 액세스 토큰 //authId
  {
 	"dto": 
 		{
-		"options": string[],
+		"optionDetailIds": string[],
 		"quantity": number
 		},
 	"file": 
