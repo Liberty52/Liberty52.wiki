@@ -1117,3 +1117,57 @@ Status:
 <<
 ```
 </details>
+
+## 라이센스 이미지
+<details>
+  <summary>[관리자] 라이센스 이미지 추가</summary>
+<br>
+
+
+@박찬길 (Unlicensed) 
+
+
+```java
+POST /licenseImage
+REQUEST
+{
+  "LB-Role" : accessToken,
+  "dto" : 
+ {
+    "artistName":"박찬길",
+    "artName":"별이 빛나는 밤",
+    "startDate":"2023-11-01",
+    "endDate":"2023-11-30",
+    "stock":5
+ },
+"image" : MultiPartFile
+
+``` 
+</details>
+
+<details>
+  <summary>[관리자] 라이센스 이미지 조회</summary>
+<br>
+
+
+@박찬길 (Unlicensed) 
+
+
+```java
+GET /licenseImage
+REQUEST
+{
+  "LB-Role" : accessToken
+}
+RESPONSE
+{
+        id : 라이센스 이미지 id
+	artistName : 작가 이름
+	artName : 작품 이름
+	startDate : 이벤트 시작일
+	endDate : 이벤트 종료일
+	licenseImageUrl : 작품 이미지 url
+	stock : 작품 수량
+}
+``` 
+</details>
