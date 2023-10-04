@@ -1140,7 +1140,7 @@ REQUEST
     "endDate":"2023-11-30",
     "stock":5
  },
-"image" : MultiPartFile
+"image" : MultiPartFile (필수, required=true)
 
 ``` 
 </details>
