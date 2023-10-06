@@ -1128,7 +1128,7 @@ Status:
 
 
 ```java
-POST /licenseImage
+POST /admin/licenseImage
 REQUEST
 {
   "LB-Role" : accessToken,
@@ -1154,7 +1154,7 @@ REQUEST
 
 
 ```java
-GET /licenseImage
+GET /admin/licenseImage
 REQUEST
 {
   "LB-Role" : accessToken
@@ -1168,6 +1168,49 @@ RESPONSE
 	endDate : 이벤트 종료일
 	licenseImageUrl : 작품 이미지 url
 	stock : 작품 수량
+}
+``` 
+</details>
+
+<details>
+  <summary>[관리자] 라이센스 이미지 수정</summary>
+<br>
+
+
+@박찬길 (Unlicensed) 
+
+
+```java
+PUT /admin/licenseImage/{licenseImageId}
+REQUEST
+{
+  "LB-Role" : accessToken,
+  "dto" : 
+ {
+    "artistName": String,
+    "artName": String,
+    "startDate": String,
+    "endDate": String,
+    "stock": Integer
+ },
+"image" : MultiPartFile (필수는 아님, required=false)
+
+``` 
+</details>
+
+<details>
+  <summary>[관리자] 라이센스 이미지 삭제</summary>
+<br>
+
+
+@박찬길 (Unlicensed) 
+
+
+```java
+DELETE /admin/licenseImage/{licenseImageId}
+REQUEST
+{
+  "LB-Role" : accessToken,
 }
 ``` 
 </details>
