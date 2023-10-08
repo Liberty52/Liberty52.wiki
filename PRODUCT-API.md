@@ -1587,5 +1587,31 @@ request-body:
 ```
 </details>
 
+##라이선스 이미지
+
+<details>
+<summary> 라이센스 이미지 조회</summary>
+<br>
 
 
+@안수민(Unlicensed) 
+
+
+```java
+GET /licenseImage
+REQUEST
+{
+  "LB-Role" : accessToken
+}
+RESPONSE
+{
+        imageId : 라이센스 이미지 id
+	artistName : 작가 이름
+	artName : 작품 이름
+	startDate : 이벤트 시작일
+	endDate : 이벤트 종료일
+	imageUrl : 작품 이미지 url
+	stock : 작품 수량
+}
+``` 
+</details>
