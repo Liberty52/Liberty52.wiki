@@ -1570,21 +1570,19 @@ Response Status:
 
 
 
+## 이미지
 
+<details>
+<summary>업스케일링</summary>
+<br>
 
-
-
+author: @jinlee0
+```yaml
+mehotd: POST
+request-body:
+  url: string
+  scale: number
 ```
-</details>
-
-
-
-
-
-
-
-
-
 
 
 
