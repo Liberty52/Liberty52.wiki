@@ -1583,6 +1583,7 @@ request-body:
   url: string
   scale: number
 ```
+</details>
 
 
 
