@@ -1587,7 +1587,7 @@ request-body:
 ```
 </details>
 
-##라이선스 이미지
+## 라이선스 이미지
 
 <details>
 <summary> 라이센스 이미지 조회</summary>
