@@ -1578,7 +1578,7 @@ Response Status:
 
 author: @jinlee0
 ```yaml
-# authrization required
+# authorization required
 mehotd: POST
 url: /images/upscaling
 request-body:
