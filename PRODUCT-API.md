@@ -435,7 +435,7 @@ data:
   "dto": {
     "productDto": {
       "productName": string,          // 상품 이름
-      "options": string[],            // 옵션 이름 배열. (ex. "이젤 거치형", "1mm ...", "...")
+      "optionDetailIds": string[],    // 옵션 디테일 아이디 배열.
       "quantity": number,             // 수량
       "orderOptions": string[]        // 주문 옵션 이름 배열. (현재 사용 X)
     },
@@ -594,7 +594,7 @@ data:
 "dto": {
     "productDto": {
       "productName": string,          // 상품 이름
-      "options": string[],            // 옵션 이름 배열. (ex. "이젤 거치형", "1mm ...", "...")
+      "optionDetailIds": string[],    // 옵션 디테일 아이디 배열.
       "quantity": number,             // 수량
       "orderOptions": string[]        // 주문 옵션 이름 배열. (현재 사용 X)
     },
@@ -988,7 +988,7 @@ data:
 "dto": {
     "productDto": {
       "productName": string,          // 상품 이름
-      "options": string[],            // 옵션 이름 배열. (ex. "이젤 거치형", "1mm ...", "...")
+      "optionDetailIds": string[],    // 옵션 디테일 아이디 배열.
       "quantity": number,             // 수량
       "orderOptions": string[]        // 주문 옵션 이름 배열. (현재 사용 X)
     },
