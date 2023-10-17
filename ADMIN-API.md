@@ -1172,6 +1172,32 @@ RESPONSE
 ``` 
 </details>
 
+
+<details>
+ <summary>[관리자] 라이센스 이미지 상세 조회</summary>
+<br>
+@박찬길 (Unlicensed) 
+
+
+```java
+GET /admin/licenseImage/{licenseImageId}
+REQUEST
+{
+  "LB-Role" : accessToken,
+}
+RESPONSE
+{
+        id : 라이센스 이미지 id
+	artistName : 작가 이름
+	artName : 작품 이름
+	startDate : 이벤트 시작일
+	endDate : 이벤트 종료일
+	licenseImageUrl : 작품 이미지 url
+	stock : 작품 수량
+}
+``` 
+</details>
+
 <details>
   <summary>[관리자] 라이센스 이미지 수정</summary>
 <br>
