@@ -1041,7 +1041,7 @@ status
 
 
 ```
-PATCH admin/product/{productId}/introduction
+POST admin/product
 
 >> REQUEST 
 Headers: {
