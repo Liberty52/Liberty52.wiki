@@ -1054,7 +1054,7 @@ image : {
 
 data (Content-type : application/json): { 
   "name" : String(Not Blank), //상품명
-  "productState" : String(Not Null), //(Enum : "ON_SALE" or "NOT_SALE") 상품 상태
+  "productState" : String(Not Null), //상품 상태(Enum : "ON_SALE" or "NOT_SALE")
   "price" : Long(Min:0), //상품 가격
   "isCustom" : Boolean(Not Null) //커스텀 상품인지(true), 라이선스 이미지 전용 상품인지(false)
 }
