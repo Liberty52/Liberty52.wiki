@@ -1028,6 +1028,48 @@ status
 ```
 </details>
 
+
+## 상품 관리
+
+
+<details>
+  <summary>[관리자] 상품 추가</summary>
+<br>
+
+
+@김건우 (Unlicensed) 
+
+
+```
+PATCH admin/product/{productId}/introduction
+
+>> REQUEST 
+Headers: {
+  LB-Role: role
+}
+
+image : {
+  MultipartFile (required = false) //상품 사진
+}
+
+data (Content-type : application/json): { 
+  "name" : String(Not Blank), //상품명
+  "productState" : String(Not Null), //(Enum : "ON_SALE" or "NOT_SALE") 상품 상태
+  "price" : Long(Min:0), //상품 가격
+  "isCustom" : Boolean(Not Null) //커스텀 상품인지(true), 라이선스 이미지 전용 상품인지(false)
+}
+
+>> RESPONSE
+Status: 
+  201: 생성 성공
+  400: 잘못된 요청 데이터로 요청
+  415: data 요청 Content-type을 application/json로 요청하지 않는 등 잘못된 요청 타입으로 요청시 발생하는 에러
+<<
+```
+</details>
+
+
+
 ## 상품 설명 관리
 
 
