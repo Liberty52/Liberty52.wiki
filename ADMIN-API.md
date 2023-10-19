@@ -1064,6 +1064,14 @@ Status:
   201: 생성 성공
   400: 잘못된 요청 데이터로 요청
   415: data 요청 Content-type을 application/json로 요청하지 않는 등 잘못된 요청 타입으로 요청시 발생하는 에러
+Data:
+   {
+    "id": "647c573f-2e36-4240-9c7a-c614577884eb",
+    "name": "TestProduct",
+    "productState": "NOT_SALE",
+    "price": 100,
+    "custom": true
+   }
 <<
 ```
 </details>
