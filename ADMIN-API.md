@@ -272,6 +272,19 @@ data (JSON)
 		"options": array(string)		// 각 커스텀 상품의 옵션 배열
 	],
 	"customerName": string			// 주문자 이름
+
+        "orderNum": "string",
+        "paymentType": "string",
+        "paymentInfo": "object",
+        "customerName": "string",
+        "orderDelivery": {
+          "id": "string",
+          "code": "string", // 택베사 코드
+          "name": "string", // 택배사 이름
+          "trackingNumber": "string", // 운송장번호
+          "createdAt": "datetime",
+          "updatedAt": "datetime"
+        }
 }
 
 // Object PaymentInfo: 결제타입이 신용카드와 가상계좌에 따라 서로 다른 객체로 반환
