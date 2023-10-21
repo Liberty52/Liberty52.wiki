@@ -789,7 +789,19 @@ header{
    ],
    "totalProductPrice":"number",
    "deliveryFee":"number",
-   "totalPrice":"number"
+   "totalPrice":"number",
+   "orderNum": "string",
+   "paymentType": "string",
+   "paymentInfo": "object",
+   "customerName": "string",
+   "orderDelivery": {
+     "id": "string",
+     "code": "string", // 택베사 코드
+     "name": "string", // 택배사 이름
+     "trackingNumber": "string", // 운송장번호
+     "createdAt": "datetime",
+     "updatedAt": "datetime"
+   }
 }
 ```
 </details>
@@ -1134,6 +1146,18 @@ header AUTHORIZATION : 연락처
    "totalProductPrice":"number",
    "deliveryFee":"number",
    "totalPrice":"number"
+   "orderNum": "string",
+   "paymentType": "string",
+   "paymentInfo": "object",
+   "customerName": "string",
+   "orderDelivery": {
+     "id": "string",
+     "code": "string", // 택베사 코드
+     "name": "string", // 택배사 이름
+     "trackingNumber": "string", // 운송장번호
+     "createdAt": "datetime",
+     "updatedAt": "datetime"
+   }
 }
 ```
 
