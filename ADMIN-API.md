@@ -272,11 +272,6 @@ data (JSON)
 		"options": array(string)		// 각 커스텀 상품의 옵션 배열
 	],
 	"customerName": string			// 주문자 이름
-
-        "orderNum": "string",
-        "paymentType": "string",
-        "paymentInfo": "object",
-        "customerName": "string",
         "orderDelivery": {
           "id": "string",
           "code": "string", // 택베사 코드
