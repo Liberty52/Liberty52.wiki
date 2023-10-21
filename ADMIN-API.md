@@ -478,6 +478,78 @@ status:
 <<
 ```
 </details>
+
+<details>
+  <summary>[관리자] 택배사 리스트 조회</summary>
+<br>
+
+
+```
+- GET /admin/orders/courier-companies
+- 파라미터
+  - query-string
+    - "international"default: false) -> false: 국내택배사 리스트 조회, true: 국제택배사 리스트 조회
+- 정책
+  - 관리자가 아닌 경우 -> 403
+  - 스마트택배 API 호출이 정상적으로 요청되지 않은 경우 -> 500
+
+예시: GET /admin/orders/courier-companies?international=false
+
+response:
+{
+  "meta": {
+    "international": boolean,
+    "totalCount": int
+  },
+  "documents": [
+    {
+      "courierCode": string,
+      "courierName": string
+    }
+  ]
+}
+```
+
+</details>
+
+<details>
+  <summary>[관리자] 택배정보(택배사코드, 택배사이름, 운송장번호) 등록</summary>
+<br>
+
+```
+- POST /admin/orders/{orderId}/delivery
+- 파라미터
+  - uri-variable
+    - "orderId": 운송장번호 등록할 주문 ID
+  - data
+    - "courierCompanyCode": string, 택배사 코드
+    - "courierCompanyName": string, 택배사 이름
+    - "trackingNumber": string, 운송장번호
+- 정책
+  - 관리자가 아닌 경우 -> 403
+  - 상기 파라미터 중 하나라도 누락되어 있는 경우 -> 400
+  - 요청 택배사 코드 및 택배사 이름이 실제로 존재하지 않는 경우 -> 400
+  - 주문ID에 해당하는 주문 정보가 존재하지 않는 경우 -> 404
+  - 택배사 코드 및 택배사 이름 검증을 위한 스마트택배API 호출에 실패한 경우 -> 500
+
+request:
+{
+  "courierCompanyCode": string,
+  "courierCompanyName": string,
+  "trackingNumber": string
+}
+
+response:
+{
+  "orderId": string,
+  "courierCompanyCode": string,
+  "courierCompanyName": string,
+  "trackingNumber": string
+}
+```
+
+</details>
+
  
 <br>
 <br>
