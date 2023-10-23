@@ -1178,10 +1178,10 @@ image : {
 }
 
 data (Content-type : application/json, required = false): { 
-  "name" : String(Not Blank), //상품명
-  "productState" : String(Not Null), //상품 상태(Enum : "ON_SALE" or "NOT_SALE"),
-  "price" : Long(Min:0), //상품 가격
-  "isCustom" : Boolean(Not Null) //커스텀 상품인지(true), 라이선스 이미지 전용 상품인지(false)
+  "name" : String(Null or Not Blank), //상품명
+  "productState" : String(Null or Enum), //상품 상태(Enum : "ON_SALE" or "NOT_SALE"),
+  "price" : Long(Null or >0), //상품 가격
+  "isCustom" : Boolean(Null or Boolean) //커스텀 상품인지(true), 라이선스 이미지 전용 상품인지(false)
 }
 
 * notice) data없이 image만 보낼 수 있고, image없이 data만 보낼 수 있음, data 중에서도 수정 원하는 필드만 선택적으로 보낼 수 있음
