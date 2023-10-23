@@ -1134,7 +1134,7 @@ image : {
 
 data (Content-type : application/json): { 
   "name" : String(Not Blank), //상품명
-  "productState" : String(Not Null), //상품 상태(Enum : "ON_SALE" or "NOT_SALE")
+  "productState" : String(Not Null), //상품 상태(Enum : "ON_SALE" or "NOT_SALE"),
   "price" : Long(Min:0), //상품 가격
   "isCustom" : Boolean(Not Null) //커스텀 상품인지(true), 라이선스 이미지 전용 상품인지(false)
 }
@@ -1146,15 +1146,89 @@ Status:
   415: data 요청 Content-type을 application/json로 요청하지 않는 등 잘못된 요청 타입으로 요청시 발생하는 에러
 Data:
    {
-    "id": "647c573f-2e36-4240-9c7a-c614577884eb",
-    "name": "TestProduct",
-    "productState": "NOT_SALE",
-    "price": 100,
-    "custom": true
+    "id": "647c573f-2e36-4240-9c7a-c614577884eb",//생성된 상품 id
+    "name": "TestProduct", //생성된 상품명
+    "productState": "NOT_SALE", //생성된 상품 상태
+    "price": 100, //생성된 상품 가격
+    "custom": true //생성된 상품 커스텀 여부
    }
 <<
 ```
 </details>
+
+
+<details>
+  <summary>[관리자] 상품 수정</summary>
+<br>
+
+
+@김건우 (Unlicensed) 
+
+
+```
+PATCH admin/product/{productId}
+
+>> REQUEST 
+Headers: {
+  LB-Role: role
+}
+
+image : {
+  MultipartFile (required = false) //상품 사진
+}
+
+data (Content-type : application/json, required = false): { 
+  "name" : String(Not Blank), //상품명
+  "productState" : String(Not Null), //상품 상태(Enum : "ON_SALE" or "NOT_SALE"),
+  "price" : Long(Min:0), //상품 가격
+  "isCustom" : Boolean(Not Null) //커스텀 상품인지(true), 라이선스 이미지 전용 상품인지(false)
+}
+
+* notice) data없이 image만 보낼 수 있고, image없이 data만 보낼 수 있음, data 중에서도 수정 원하는 필드만 선택적으로 보낼 수 있음
+
+>> RESPONSE
+Status: 
+  200: 수정 성공
+  400: 잘못된 요청 데이터로 요청
+  404: 존재하지 않는 productId 등의 Not Found
+  415: data 요청 Content-type을 application/json로 요청하지 않는 등 잘못된 요청 타입으로 요청시 발생하는 에러
+Data:
+   {
+    "id": "647c573f-2e36-4240-9c7a-c614577884eb",//수정된 상품 id
+    "name": "newTestProduct", //수정된 상품명
+    "productState": "ON_SALE", //수정된 상품 상태
+    "price": 200, //수정된 상품 가격
+    "custom": false //수정된 상품 커스텀 여부
+   }
+<<
+```
+</details>
+
+<details>
+  <summary>[관리자] 상품 삭제</summary>
+<br>
+
+
+@김건우 (Unlicensed) 
+
+
+```
+DELETE admin/product/{productId}
+
+>> REQUEST 
+Headers: {
+  LB-Role: role
+}
+
+>> RESPONSE
+Status: 
+  204: 삭제 성공
+  403: 관리자 아님
+  404: 존재하지 않는 productId 등의 Not Found
+<<
+```
+</details>
+
 
 
 
