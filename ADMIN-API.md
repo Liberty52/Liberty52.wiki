@@ -922,7 +922,81 @@ status
 ```
 </details>
 
+<details>
+  <summary>[관리자] 상품 API - 상품 소개 생성 및 수정</summary>
+<br>
 
+```
+PATCH  /admin/product/{productId}/introduction
+
+>> REQUEST 
+Headers: {
+  LB-Role: role
+}
+
+RequestBody: {
+  content : String (maxSize : 10000)
+}
+
+>> RESPONSE
+Status: 
+  204: 생성 및 수정 성공
+  403 : ADMIN 인증 X
+  404: 존재하지 않는 productId 등의 Not Found
+<<
+```
+
+</details>
+
+<details>
+  <summary>[관리자] 상품 API - 상품 소개 삭제</summary>
+<br>
+
+```
+DELETE  /admin/product/{productId}/introduction
+
+>> REQUEST 
+Headers: {
+  LB-Role: role
+}
+
+>> RESPONSE
+Status: 
+  200: 삭제 성공
+  403: 관리자 아님
+  404: 존재하지 않는 productId 등의 Not Found
+<<
+```
+
+</details>
+
+
+</details>
+
+<details>
+  <summary>[관리자] 상품 API - 상품 소개 이미지 url 반환 </summary>
+<br>
+
+```
+POST /admin/productIntroduction/img
+
+>> REQUEST 
+Headers: {
+  LB-Role: role
+}
+
+file: {
+  MultipartFile (required = true) //상품 사진
+}
+
+>> RESPONSE
+Status: 
+  200: url 반환 성공
+  403: 관리자 아님
+<<
+```
+
+</details>
 
 <br>
 <br>
