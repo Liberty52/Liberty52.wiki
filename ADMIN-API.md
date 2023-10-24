@@ -183,14 +183,15 @@ status
 
 ## 주문 관리
 <details>
-  <summary>[관리자] 주문 상태 변경 </summary>
-<br>
+  <summary> [관리자] 주문 상태 변경 </summary>
+  <br>
+  author: @박찬길 (Unlicensed) 
 
+```
 PUT  /admin/orders/{orderId}/status
-
 Authorization : LB-Role
-RequestParam : 요청한 상태 입력, EX) "DELIVERING"
-
+Request Param : 요청한 상태 입력
+```
 </details>
 
 
