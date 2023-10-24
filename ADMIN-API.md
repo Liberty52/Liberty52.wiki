@@ -182,6 +182,18 @@ status
  
 
 ## 주문 관리
+<details>
+  <summary>[관리자] 주문 상태 변경 </summary>
+<br>
+
+PUT  /admin/orders/{orderId}/status
+
+Authorization : LB-Role
+RequestParam : 요청한 상태 입력, EX) "DELIVERING"
+
+</details>
+
+
 
 <details>
   <summary>[관리자] 주문 내역 조회 - 주문 리스트 조회</summary>
