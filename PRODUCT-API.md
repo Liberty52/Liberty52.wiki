@@ -33,7 +33,7 @@ POST /product/carts/custom-products
 Request Header: AUTHORIZATION
 Request body: {
       "dto": {
-         "productName": string,
+         "productId": string,
          "optionDetailIds": string[],
          "quantity": number
       },
@@ -133,7 +133,7 @@ author: @박찬길
 
 
 ```
-PATCH /product/carts/customProducts/{customProductId}
+PATCH /carts/custom-products/{customProductId}
 Request Header: AUTHORIZATION 액세스 토큰 //authId
  {
 	"dto": 
