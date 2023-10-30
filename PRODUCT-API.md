@@ -1660,11 +1660,11 @@ RESPONSE
   id String : 옵션ID
   name String : 옵션이름
      [
-        id : 라이센스 이미지 id
-	artName : 작품 이름
-        artistName : 작가 이름
+        id String : 라이센스 이미지 id
+	artName String : 작품 이름
+        artistName String : 작가 이름
 	stock int :작품 수량
-	artUrl : 작품 이미지 url
+	artUrl String : 작품 이미지 url
 	price int : 작품 가
       ]
 }
