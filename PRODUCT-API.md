@@ -1571,7 +1571,11 @@ Response Body: {
   name: string,                Liberty 52_Frame, 제품 이름
   state: string,               onSale ,  판매 상태
   price: number,                100원 ,   가격
-  introductionImageUrl: string    상품소개 이미지
+  content: string    상품소개 이미지
+  isCustom: boolean            상품타입 커스텀 여부
+  courierName: string          택배회사
+  deliveryFee: int             택배비
+
   options: [{
     id: string,               옵션 아이디
     name: string,             옵션 이름
