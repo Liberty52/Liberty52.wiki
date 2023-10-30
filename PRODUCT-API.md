@@ -1659,7 +1659,7 @@ RESPONSE
 {
   id String : 옵션ID
   name String : 옵션이름
-     [
+    optionItems: [
         id String : 라이센스 이미지 id
 	artName String : 작품 이름
         artistName String : 작가 이름
