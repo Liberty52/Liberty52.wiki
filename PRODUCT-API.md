@@ -1530,7 +1530,7 @@ author: @Jin Lee (Unlicensed)
 
 
 ```
-GET /{service-name}/products
+GET /products
 페이징 가능. ?page=0&size=10&sort=price,desc&sort=name
 
 Response Body: {
@@ -1565,7 +1565,7 @@ author: @Jin Lee (Unlicensed)
 
 
 ```
-GET /{service-name}/products/{productId}
+GET /products/{productId}
 Response Body: {
   id: string,                  LIB-001, 제품 아이디
   name: string,                Liberty 52_Frame, 제품 이름
