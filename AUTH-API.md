@@ -338,7 +338,7 @@ Body : {
 
 
 <details>
-  <summary>공지사항 댓글 생성</summary>
+  <summary>공지사항 댓글 조회</summary>
 
 <br>
 author : @김건우
@@ -346,7 +346,7 @@ author : @김건우
 ```
 GET /notices/{noticeId}/comments?page={페이지번호}&size={사이즈}&sort={정렬기준필드명},{정렬방식}
 * 0페이지가 1페이지임
-* 예시 URL = /notices/NOTICE-001/comments?page=0&size=5&sort=createdAt,desc
+* 예시 요청 = /notices/NOTICE-001/comments?page=0&size=5&sort=createdAt,desc
 
 
 <Response>
