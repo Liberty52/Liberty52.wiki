@@ -337,6 +337,113 @@ Body : {
 </details>
 
 
+<details>
+  <summary>공지사항 댓글 생성</summary>
+
+<br>
+author : @김건우
+
+```
+GET /notices/{noticeId}/comments?page={페이지번호}&size={사이즈}&sort={정렬기준필드명},{정렬방식}
+* 0페이지가 1페이지임
+* 예시 URL = /notices/NOTICE-001/comments?page=0&size=5&sort=createdAt,desc
+
+
+<Response>
+Status : 200(성공),404(없는 공지사항),500(잘못된 pageable 요청)
+Body : {
+    "content": [
+        {
+            "commentId": "c02c1b40-7286-418f-a110-99df48b9212f",
+            "noticeId": "NOTICE-001",
+            "writerId": "TESTER-001",
+            "writerName": "김테스터",
+            "writerEmail": "test@gmail.com",
+            "content": "댓글이에요5",
+            "createdAt": "2023-11-04T02:01:29.270715",
+            "updatedAt": null
+        },
+        {
+            "commentId": "3640fbd3-6d4b-4159-83a1-a8378487559c",
+            "noticeId": "NOTICE-001",
+            "writerId": "TESTER-001",
+            "writerName": "김테스터",
+            "writerEmail": "test@gmail.com",
+            "content": "댓글이에요4",
+            "createdAt": "2023-11-04T02:01:26.759",
+            "updatedAt": null
+        },
+        {
+            "commentId": "10a7b973-53bb-41d7-a4b9-d38bbfc8e50b",
+            "noticeId": "NOTICE-001",
+            "writerId": "TESTER-001",
+            "writerName": "김테스터",
+            "writerEmail": "test@gmail.com",
+            "content": "댓글이에요3",
+            "createdAt": "2023-11-04T02:01:23.105506",
+            "updatedAt": null
+        },
+        {
+            "commentId": "bfe640ab-c09e-4329-a736-55af22022f97",
+            "noticeId": "NOTICE-001",
+            "writerId": "TESTER-001",
+            "writerName": "김테스터",
+            "writerEmail": "test@gmail.com",
+            "content": "댓글이에요2",
+            "createdAt": "2023-11-04T02:01:20.379802",
+            "updatedAt": null
+        },
+        {
+            "commentId": "294ff417-1677-46bd-9781-3a3f8b1a7957",
+            "noticeId": "NOTICE-001",
+            "writerId": "TESTER-001",
+            "writerName": "김테스터",
+            "writerEmail": "test@gmail.com",
+            "content": "댓글이에요1",
+            "createdAt": "2023-11-04T02:01:17.698397",
+            "updatedAt": null
+        }
+    ],
+    "pageable": {
+        "sort": [
+            {
+                "direction": "DESC",
+                "property": "createdAt",
+                "ignoreCase": false,
+                "nullHandling": "NATIVE",
+                "descending": true,
+                "ascending": false
+            }
+        ],
+        "offset": 0,
+        "pageSize": 5,
+        "pageNumber": 0,
+        "paged": true,
+        "unpaged": false
+    },
+    "last": false,
+    "totalElements": 14,
+    "totalPages": 3,
+    "first": true,
+    "size": 5,
+    "number": 0,
+    "sort": [
+        {
+            "direction": "DESC",
+            "property": "createdAt",
+            "ignoreCase": false,
+            "nullHandling": "NATIVE",
+            "descending": true,
+            "ascending": false
+        }
+    ],
+    "numberOfElements": 5,
+    "empty": false
+}  
+```
+</details>
+
+
 <br>
 <br>
 <br>
