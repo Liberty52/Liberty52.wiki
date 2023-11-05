@@ -1,6 +1,8 @@
 
 
-### Admin 서비스 삭제 전 API 흐름
+## API 흐름 
+
+#### with Admin 서비스
 
 <table>
   <tr>
@@ -12,7 +14,7 @@
 <br>
 
 
-### Admin 서비스 삭제 후 API 흐름
+#### without Admin 서비스
 
 <table>
   <tr>
@@ -23,7 +25,7 @@
 
 <br>
 
-### API 요청 예시
+## API 요청 예시
 
 ![Blank diagram - Page 5 (4)](https://github.com/Liberty52/Liberty52/assets/46955032/0b8bc808-b9cc-43ca-8947-9f0ef7985d07)
 
