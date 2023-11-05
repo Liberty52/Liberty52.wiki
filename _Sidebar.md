@@ -4,4 +4,4 @@
 - [[LADR] Admin 서비스 제거](https://github.com/Liberty52/Liberty52/wiki/%5BLADR%5D-Admin-%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%82%AD%EC%A0%9C)
 - [[LADR] SpringDoc Open API를 사용한 API 명세 관리](https://github.com/Liberty52/Liberty52/wiki/%5BLADR%5D-SpringDoc-Open-API%EB%A5%BC-%EC%82%AC%EC%9A%A9%ED%95%9C-API-%EB%AA%85%EC%84%B8-%EA%B4%80%EB%A6%AC)
 - [[LADR] ArgoCD를 활용한 CD](https://github.com/Liberty52/Liberty52/wiki/%5BLADR%5D-ArgoCD%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-CD)
-- [API 요청 흐름](https://github.com/Liberty52/Liberty52/wiki/API-%EC%9A%94%EC%B2%AD-%ED%9D%90%EB%A6%84)
+- [ADMIN 서비스 삭제에 따른 API 요청 흐름 변화](https://github.com/Liberty52/Liberty52/wiki/API-%EC%9A%94%EC%B2%AD-%ED%9D%90%EB%A6%84)
