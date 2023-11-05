@@ -1,8 +1,4 @@
-### API 요청 예시
 
-![Blank diagram - Page 5 (4)](https://github.com/Liberty52/Liberty52/assets/46955032/0b8bc808-b9cc-43ca-8947-9f0ef7985d07)
-
-<br>
 
 ### Admin 서비스 삭제 전 API 흐름
 
@@ -26,6 +22,11 @@
 </table>
 
 <br>
+
+### API 요청 예시
+
+![Blank diagram - Page 5 (4)](https://github.com/Liberty52/Liberty52/assets/46955032/0b8bc808-b9cc-43ca-8947-9f0ef7985d07)
+
 
 
 
