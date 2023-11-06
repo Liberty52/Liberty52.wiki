@@ -461,7 +461,7 @@ Body : {
 author : @김건우
 
 ```
-PATCH /notices/{noticeId}/comments/{commentID}
+PATCH /notices/{noticeId}/comments/{commentId}
 
 <Request>
 Header: {
