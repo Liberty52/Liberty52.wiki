@@ -348,9 +348,10 @@ author : @김건우
 GET /notices/{noticeId}/comments?page={페이지번호}&size={사이즈}&sort={정렬기준필드명},{정렬방식}
 * 0페이지가 1페이지임
 * 예시 요청 = /notices/NOTICE-001/comments?page=0&size=5&sort=createdAt,desc
+* 예시 요청에서는 김테스터 계정으로 로그인된 상황으로 가정, header에 access token을 담아 전송했다고 가정
 <Request>
 Header: {
- "Authorization" : ${access_token}
+ "Authorization" : ${access_token} (required=false)
 }
 
 
