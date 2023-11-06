@@ -328,9 +328,10 @@ Body : {
   "writerId": "TESTER-001", //해당 댓글 작성자id
   "writerName": "김테스터", //해당 댓글 작성자 이름
   "writerEmail": "test@gmail.com", //해당 댓글 작성자 이메일
-  "content": "댓글이에요", //댓글 내용
+  "content": "수정된 댓글이에요", //댓글 내용
   "createdAt": "2023-11-02T22:45:18.586432", //생성시각
-  "updatedAt": null //수정시각
+  "updatedAt": "2023-11-05T08:20:15.336432", //수정시각
+  "mine": true //현재 로그인한 유저가 작성한 글인지 여부(이 경우 반드시 true 반환)
  }
 }  
 ```
@@ -347,6 +348,10 @@ author : @김건우
 GET /notices/{noticeId}/comments?page={페이지번호}&size={사이즈}&sort={정렬기준필드명},{정렬방식}
 * 0페이지가 1페이지임
 * 예시 요청 = /notices/NOTICE-001/comments?page=0&size=5&sort=createdAt,desc
+<Request>
+Header: {
+ "Authorization" : ${access_token}
+}
 
 
 <Response>
@@ -361,7 +366,8 @@ Body : {
             "writerEmail": "test@gmail.com",
             "content": "댓글이에요5",
             "createdAt": "2023-11-04T02:01:29.270715",
-            "updatedAt": null
+            "updatedAt": null,
+            "mine": true //현재 로그인한 유저가 작성한 글인지 여부 (아닐 경우 false)
         },
         {
             "commentId": "3640fbd3-6d4b-4159-83a1-a8378487559c",
@@ -371,7 +377,8 @@ Body : {
             "writerEmail": "test@gmail.com",
             "content": "댓글이에요4",
             "createdAt": "2023-11-04T02:01:26.759",
-            "updatedAt": null
+            "updatedAt": null,
+            "mine": true
         },
         {
             "commentId": "10a7b973-53bb-41d7-a4b9-d38bbfc8e50b",
@@ -381,7 +388,8 @@ Body : {
             "writerEmail": "test@gmail.com",
             "content": "댓글이에요3",
             "createdAt": "2023-11-04T02:01:23.105506",
-            "updatedAt": null
+            "updatedAt": null,
+            "mine": true
         },
         {
             "commentId": "bfe640ab-c09e-4329-a736-55af22022f97",
@@ -391,7 +399,8 @@ Body : {
             "writerEmail": "test@gmail.com",
             "content": "댓글이에요2",
             "createdAt": "2023-11-04T02:01:20.379802",
-            "updatedAt": null
+            "updatedAt": null,
+            "mine": true
         },
         {
             "commentId": "294ff417-1677-46bd-9781-3a3f8b1a7957",
@@ -401,7 +410,8 @@ Body : {
             "writerEmail": "test@gmail.com",
             "content": "댓글이에요1",
             "createdAt": "2023-11-04T02:01:17.698397",
-            "updatedAt": null
+            "updatedAt": null,
+            "mine": true
         }
     ],
     "pageable": {
@@ -439,6 +449,41 @@ Body : {
     ],
     "numberOfElements": 5,
     "empty": false
+}  
+```
+</details>
+
+
+<details>
+  <summary>공지사항 댓글 수정</summary>
+
+<br>
+author : @김건우
+
+```
+PATCH /notices/{noticeId}/comments/{commentID}
+
+<Request>
+Header: {
+ "Authorization" : ${access_token}
+}
+Body: {
+ "content" : String //수정할 댓글 내용(Not Blank)
+}
+
+<Response>
+Status : 200(성공),400(잘못된 데이터로 요청),401(존재하지 않는 유저),403(권한 없음),404(존재하지 않는 공지사항 or 댓글)
+Body : {
+  "commentId": "72735f0a-4a15-4a1d-ab03-e8f200bbe476", //댓글id
+  "noticeId": "NOTICE-001", //해당 댓글이 속한 공지사항id
+  "writerId": "TESTER-001", //해당 댓글 작성자id
+  "writerName": "김테스터", //해당 댓글 작성자 이름
+  "writerEmail": "test@gmail.com", //해당 댓글 작성자 이메일
+  "content": "댓글이에요", //댓글 내용
+  "createdAt": "2023-11-02T22:45:18.586432", //생성시각
+  "updatedAt": null, //수정시각
+  "mine": true //현재 로그인한 유저가 작성한 글인지 여부(이 경우 반드시 true 반환)
+ }
 }  
 ```
 </details>
