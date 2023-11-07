@@ -111,10 +111,10 @@ Response: {
                     "detailName": string, 
                     "price": number,
                     "require": boolean
-                    "courierName" : string
-                    "deliveryFee" : number
                 }
             ]
+              "courierName" : string
+              "deliveryFee" : number
         }
     ]
 }
