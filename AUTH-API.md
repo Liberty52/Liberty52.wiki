@@ -490,6 +490,47 @@ Body : {
 </details>
 
 
+<details>
+  <summary>공지사항 댓글 삭제</summary>
+
+<br>
+author : @김건우
+
+```
+DELETE /notices/{noticeId}/comments/{commentId}
+
+<Request>
+Header: {
+ "Authorization" : ${access_token}
+}
+
+<Response>
+Status : 204(성공),400(잘못된 데이터로 요청),401(존재하지 않는 유저),403(권한 없음),404(존재하지 않는 공지사항 or 댓글)
+
+```
+</details>
+
+
+<details>
+  <summary>공지사항 댓글 삭제 (관리자)</summary>
+
+<br>
+author : @김건우
+
+```
+DELETE admin/notices/{noticeId}/comments/{commentId}
+
+<Request>
+Header: {
+ "LB-Role" : Role
+}
+
+<Response>
+Status : 204(성공),400(잘못된 데이터로 요청),401(존재하지 않는 유저),403(권한 없음),404(존재하지 않는 공지사항 or 댓글)
+
+```
+</details>
+
 <br>
 <br>
 <br>
