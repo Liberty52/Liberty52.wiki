@@ -1531,3 +1531,47 @@ REQUEST
 }
 ``` 
 </details>
+
+
+
+
+
+## 경영
+
+
+<details>
+  <summary>매출 정보 조회</summary>
+<br>
+
+
+@김건우 (Unlicensed) 
+
+
+
+```
+GET /admin/sales
+Request Header
+{
+  "LB-Role" : accessToken,
+}
+Request Body
+{
+  "startDate" : LocalDate (required = false)
+  "endDate" : LocalDate (required = false)
+  "productName" : String (required = false)
+}
+* 요청 예시
+전체 기간에 대한 조회 : body없이 요청
+상품별 조회 : productName만 명시해 요청
+특정 기간 이후의 조회 : startDate만 명시해 요청
+특정 기간 까지의 조회 : endDate만 명시해 요청
+특정 기간 사이의 조회 : startDate, endDate 명시해 요청
+...
+Response Status : 200(성공), 400(잘못된 요청데이터 양식), 401(토큰 없음 - 비 로그인 상태 등), 403(권한 없음 - 관리자 아님 등)
+Response Body
+{
+ salesMoney : 매출액 (Long)
+ salesQuantity : 판매량 (Long)
+}
+``` 
+</details>
