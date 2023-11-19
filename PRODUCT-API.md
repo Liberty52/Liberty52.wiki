@@ -348,7 +348,7 @@ body: {
             ]
         "licenseOption": {
                  "licenseOptionId" String : 옵션ID
-                 "optionNameString" : 옵션이름
+                 "optionName"  String" : 옵션이름
                  "licenseOptionDetailList": [  
                           "licenseOptionDetailId" String : 라이센스 이미지 id
 	                  "artName" String : 작품 이름
