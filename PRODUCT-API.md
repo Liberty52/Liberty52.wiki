@@ -115,6 +115,7 @@ Response: {
             ]
               "courierName" : string
               "deliveryFee" : number
+              "isCustom" : boolean
         }
     ]
 }
