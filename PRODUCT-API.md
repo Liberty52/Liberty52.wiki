@@ -336,6 +336,7 @@ Request Header: {
 body: {
   [
         "productId": String,
+        "isCustom" : boolean 
         "productOptionList": [
                 "optionId": String,
                 "optionName": String,
@@ -347,15 +348,15 @@ body: {
                          ]
             ]
         "licenseOption": {
-                 "licenseOptionId" String : 옵션ID
-                 "optionName"  String" : 옵션이름
+                 "licenseOptionId" : String 옵션ID
+                 "optionName" :  String 옵션이름
                  "licenseOptionDetailList": [  
-                          "licenseOptionDetailId" String : 라이센스 이미지 id
-	                  "artName" String : 작품 이름
-                          "artistName" String : 작가 이름
-	                  "stock" int :작품 수량
-                          "price" int : 작품 가격
-	                  "artUrl" String : 작품 이미지 url
+                          "licenseOptionDetailId" : String 라이센스 이미지 id
+	                  "artName" : String 작품 이름
+                          "artistName" : String 작가 이름
+	                  "stock" : int 작품 수량
+                          "price" : int 작품 가격
+	                  "artUrl" : String 작품 이미지 url
 
                                 ]
                        }
