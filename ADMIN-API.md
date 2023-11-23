@@ -1549,7 +1549,7 @@ REQUEST
 
 
 ```
-GET /admin/sales
+POST /admin/sales
 Request Header
 {
   "LB-Role" : accessToken,
