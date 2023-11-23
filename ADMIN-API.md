@@ -1577,8 +1577,8 @@ Response Body
     "totalSalesQuantity": 전체 판매량,
     "monthlySales": {
         "2022 - 10": {
-            "salesQuantity": 해당 기간 매출액,
-            "salesMoney": 해당 기간 판매량
+            "salesQuantity": 해당 기간 판매량,
+            "salesMoney": 해당 기간 매출액
         },
         "2023 - 4": {
             "salesQuantity": 10,
