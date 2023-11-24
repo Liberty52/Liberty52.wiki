@@ -61,7 +61,35 @@ body: {
 </details>
 
 
+<details>
+  <summary>라이선스 상품 장바구니 추가</summary>
+<br>
 
+DEPRECATED
+
+author: @안수민
+
+```
+POST/cart-items/
+Status: 
+  201: 추가 성공
+  404: productId에 해당하는 Product가 없거나 관련된 옵션이 없음
+
+Request Header: {
+ "authId" : ${userId}
+}
+POST /product/carts/custom-products
+Request Header: AUTHORIZATION
+Request body: {
+      "dto": {
+         "productId": string,
+         "optionDetailIds": string[],
+         "licenseOptionId" : String,
+         "quantity": number
+      },
+}
+
+</details>
 
 
 
@@ -154,7 +182,28 @@ Request Header: AUTHORIZATION 액세스 토큰 //authId
 </details>
 
 
+<details>
+  <summary>라이선스 상품 장바구니 수정</summary>
+<br>
 
+author: @박찬길
+
+
+```
+PATCH /carts/custom-products/{customProductId}
+Request Header: AUTHORIZATION 액세스 토큰 //authId
+ {
+	"dto": 
+		{
+		"optionDetailIds": string[],
+                "licenseOptionId" : String,
+		"quantity": number
+		},
+	
+}
+```
+
+</details>
 
 
 
