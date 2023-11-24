@@ -183,7 +183,28 @@ Request Header: AUTHORIZATION 액세스 토큰 //authId
 
 
 
+<details>
+  <summary>라이선스 상품 장바구니 수정</summary>
+<br>
 
+author: @박찬길
+
+
+```
+PATCH /carts/custom-products/{customProductId}
+Request Header: AUTHORIZATION 액세스 토큰 //authId
+ {
+	"dto": 
+		{
+		"optionDetailIds": string[],
+                "licenseOptionId" : String,
+		"quantity": number
+		},
+	
+}
+```
+
+</details>
 
 
 
