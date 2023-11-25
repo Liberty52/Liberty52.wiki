@@ -6,3 +6,4 @@
 - [[LADR] ArgoCD를 활용한 CD](https://github.com/Liberty52/Liberty52/wiki/%5BLADR%5D-ArgoCD%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-CD)
 - [ADMIN 서비스 삭제에 따른 API 요청 흐름 변화](https://github.com/Liberty52/Liberty52/wiki/API-%EC%9A%94%EC%B2%AD-%ED%9D%90%EB%A6%84)
 - [[LADR] 서비스 메시 아키텍처 도입](https://github.com/Liberty52/Liberty52/wiki/%5BLADR%5D-%EC%84%9C%EB%B9%84%EC%8A%A4-%EB%A9%94%EC%8B%9C-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%EB%8F%84%EC%9E%85)
+- [[공통 라이브러리] 리버티 인증 모듈](https://github.com/Liberty52/Liberty52/wiki/%EB%A6%AC%EB%B2%84%ED%8B%B0-%EC%9D%B8%EC%A6%9D-%EB%AA%A8%EB%93%88)
