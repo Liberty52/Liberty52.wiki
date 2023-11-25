@@ -77,7 +77,7 @@ Status:
 Request Header: {
  "authId" : ${userId}
 }
-POST /product/carts/custom-products
+POST /product/carts/license-products
 Request Header: AUTHORIZATION
 Request body: {
       "dto": {
@@ -191,7 +191,7 @@ author: @박찬길
 
 
 ```
-PATCH /carts/custom-products/{customProductId}
+PATCH /carts/license-products/{customProductId}
 Request Header: AUTHORIZATION 액세스 토큰 //authId
  {
 	"dto": 
