@@ -1575,20 +1575,20 @@ Response Body
 {
     "totalSalesMoney": 전체 매출액,
     "totalSalesQuantity": 전체 판매량,
-    "monthlySales": {
-        "2022 - 10": {
-            "salesQuantity": 해당 기간 판매량,
-            "salesMoney": 해당 기간 매출액
+    "monthlySales": [
+        {
+            "year": "2022", //해당 연도
+            "month": "11", //해당 월
+            "salesMoney": 1500, //해당 년-월 매출액
+            "salesQuantity": 3 //해당 년-월 판매량
         },
-        "2023 - 4": {
-            "salesQuantity": 10,
-            "salesMoney": 30000
-        },
-        "2023 - 11": {
-            "salesQuantity": 1,
-            "salesMoney": 50000
+        {
+            "year": "2023",
+            "month": "11",
+            "salesMoney": 6500,
+            "salesQuantity": 13
         }
-    }
+    ]
 }
 ``` 
 </details>
