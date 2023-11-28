@@ -131,6 +131,9 @@ Response: {
             "imageUrl": string,
             "price": number,
             "quantity": number,
+            "courierName" : string,
+            "deliveryFee" : number,
+            "isCustom" : boolean,
             "options": [
                 {
                     "optionId": string, 
@@ -140,10 +143,16 @@ Response: {
                     "price": number,
                     "require": boolean
                 }
+             "license": [
+                {
+                    "optionId": string, 
+                    "optionName": string, 
+                    "detailId": string, 
+                    "detailName": string, 
+                    "price": number,
+                }
             ]
-              "courierName" : string
-              "deliveryFee" : number
-              "isCustom" : boolean
+              
         }
     ]
 }
