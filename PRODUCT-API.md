@@ -192,7 +192,7 @@ Request Header: AUTHORIZATION 액세스 토큰 //authId
 </details>
 
 <details>
-  <summary>장바구니 수정</summary>
+  <summary>장바구니 이미지 수정</summary>
 <br>
 
 author: @박찬길
