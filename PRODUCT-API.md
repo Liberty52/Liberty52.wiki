@@ -83,7 +83,7 @@ Request body: {
       "dto": {
          "productId": string,
          "optionDetailIds": string[],
-         "licenseOptionId" : String,
+         "licenseOptionDetailId" : String,
          "quantity": number
       },
 }
@@ -127,6 +127,7 @@ Response: {
     "customProdusts": [
         {
             "id": string, # 커스텀 프로덕트 아이디
+            "productId": string, 상품아이디
             "name":    string,
             "imageUrl": string,
             "price": number,
@@ -190,7 +191,24 @@ Request Header: AUTHORIZATION 액세스 토큰 //authId
 
 </details>
 
+<details>
+  <summary>장바구니 수정</summary>
+<br>
 
+author: @박찬길
+
+
+```
+PATCH /carts/custom-products/image/{customProductId}
+Request Header: AUTHORIZATION 액세스 토큰 //authId
+
+	"file": 
+	{
+	imageFile : MultipartFile,
+	}
+```
+
+</details>
 
 <details>
   <summary>라이선스 상품 장바구니 수정</summary>
